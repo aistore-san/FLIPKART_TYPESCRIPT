@@ -1,0 +1,274 @@
+{
+  "cookies": [
+    {
+      "name": "_GRECAPTCHA",
+      "value": "09AKhCRwjYPcd56c2Tb__S9cAQ0bgI4sbUKokSODuxIirC7EJ-zwRm_1rPFIbirPZMHR7MiD3KejpAJX9Aa-9YNyo",
+      "domain": "www.google.com",
+      "path": "/recaptcha",
+      "expires": 1787307499.834926,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "Network-Type",
+      "value": "4g",
+      "domain": ".flipkart.com",
+      "path": "/account",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "solved_captcha",
+      "value": "1771755500-27531-0-c4a172d8b45705c595ac146e1ef3945b9841639b9ea4e77a38c43b05fd595060",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "T",
+      "value": "TI177175550008800104301616830175191565582088060058978659888362328737",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1803291513.785671,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "K-ACTION",
+      "value": "null",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1803291513.786256,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "vh",
+      "value": "720",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1803291514.497217,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "vw",
+      "value": "1280",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1803291514.497493,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dpr",
+      "value": "1.0000000149011612",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1803291514.497668,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "vd",
+      "value": "VI72EA7CA185EE4D979013BB0847DE6904-1771755501023-1.1771755501.1771755501.153876252",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1787533977.066067,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "demdex",
+      "value": "87211796951128666282806616619796740152",
+      "domain": ".demdex.net",
+      "path": "/",
+      "expires": 1787307501.63024,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AMCVS_17EB401053DAF4840A490D4C%40AdobeOrg",
+      "value": "1",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AMCV_17EB401053DAF4840A490D4C%40AdobeOrg",
+      "value": "-227196251%7CMCIDTS%7C20507%7CMCMID%7C87230480192134574182808765946357410678%7CMCAAMLH-1772360301%7C12%7CMCAAMB-1772360301%7C6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y%7CMCOPTOUT-1771762701s%7CNONE%7CMCAID%7CNONE",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1806315501.81102,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "s_sq",
+      "value": "flipkart-prd%3D%2526pid%253Dwww.flipkart.com%25253Aaccount%25253Alogin%2526pidt%253D1%2526oid%253DfunctionJr%252528%252529%25257B%25257D%2526oidt%253D2%2526ot%253DDIV",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ULSN",
+      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjb29raWUiLCJhdWQiOiJmbGlwa2FydCIsImlzcyI6ImF1dGguZmxpcGthcnQuY29tIiwiY2xhaW1zIjp7ImdlbiI6IjEiLCJ1bmlxdWVJZCI6IlVVSTI2MDIyMjE1NDgzMzYwNUpPQVZEWEwiLCJma0RldiI6bnVsbH0sImV4cCI6MTc4NzUzNTUxMywiaWF0IjoxNzcxNzU1NTEzLCJqdGkiOiI0MzVjN2MyYi02MGFhLTRkYjktOGYxOS1kZDU1YzY5MjZhNTMifQ.LpFSSaN8BkmCbGTTEHXDkG2_VGwAVgkdw_SOc-RLMSM",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1787307513.673559,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "at",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjhlM2ZhMGE3LTJmZDMtNGNiMi05MWRjLTZlNTMxOGU1YTkxZiJ9.eyJleHAiOjE3NzE3NTczMTMsImlhdCI6MTc3MTc1NTUxMywiaXNzIjoia2V2bGFyIiwianRpIjoiMGYxNmI2NmItNWQxZi00NmY2LThkZTMtNDU4MzhmNWJjZmI3IiwidHlwZSI6IkFUIiwiZElkIjoiVEkxNzcxNzU1NTAwMDg4MDAxMDQzMDE2MTY4MzAxNzUxOTE1NjU1ODIwODgwNjAwNTg5Nzg2NTk4ODgzNjIzMjg3MzciLCJiSWQiOiJPTlZBQkEiLCJrZXZJZCI6IlZJNzJFQTdDQTE4NUVFNEQ5NzkwMTNCQjA4NDdERTY5MDQiLCJ0SWQiOiJtYXBpIiwiZWFJZCI6IlFNMUVYUjBxY08taUI2VGp5eWRCNkhJWV9jTFNpOG05IiwidnMiOiJMSSIsInoiOiJDSCIsIm0iOnRydWUsImdlbiI6NH0.nXgQRUwPyMadKBPi2aJYfru4EjKyOwaCjjRO627nCq0",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1803291513.785998,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "rt",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjNhNzdlZTgxLTRjNWYtNGU5Ni04ZmRlLWM3YWMyYjVlOTA1NSJ9.eyJleHAiOjE3ODczOTM5MTMsImlhdCI6MTc3MTc1NTUxMywiaXNzIjoia2V2bGFyIiwianRpIjoiMWNkMDFiN2YtMzA0OS00YTA1LWIxYjEtZjQ2YWEwM2I5ZDhiIiwidHlwZSI6IlJUIiwiZElkIjoiVEkxNzcxNzU1NTAwMDg4MDAxMDQzMDE2MTY4MzAxNzUxOTE1NjU1ODIwODgwNjAwNTg5Nzg2NTk4ODgzNjIzMjg3MzciLCJiSWQiOiJPTlZBQkEiLCJrZXZJZCI6IlZJNzJFQTdDQTE4NUVFNEQ5NzkwMTNCQjA4NDdERTY5MDQiLCJ0SWQiOiJtYXBpIiwibSI6eyJ0eXBlIjoibiJ9LCJ2IjoiWUZFTEo2In0.yZiogk76Pi1n5SGBBYjOk1R2KwLl85VY3G7MvpDh7fY",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1803291513.786161,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ud",
+      "value": "5.C-qjxZfTgyj7ggjhZvArzqipJTaVqG2EW8v8eHTZdKBgbLXx962kza5bLOaYLZ_yhX_p3S0W7aOAcAB7iq2mvhsZmKewYDtAT4YL5_xLi_LLaVU4WKCQG_J44fLwwCh00tHk1lNvHbv3b-Cp1J1mYBCR_05XHIklHEO9Ks6Y_OM",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1787307513.674094,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "S",
+      "value": "d1t14P20/VWNaID8MWD8/Gj8/PwJ1LYsXZIobejmJ0KDMA89FjDSgKkVcdCn6YG7wgx/2Iiox8AMnsvCkOX6DygzFAQ==",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1787307513.674245,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SN",
+      "value": "VI72EA7CA185EE4D979013BB0847DE6904.TOK3BCA95EE7FC74CAE8659F7F016A790BF.1771755513763.LI",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": 1803291513.785867,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fonts-loaded",
+      "value": "en_loaded",
+      "domain": "www.flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "Network-Type",
+      "value": "4g",
+      "domain": ".flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "isH2EnabledBandwidth",
+      "value": "true",
+      "domain": "www.flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "h2NetworkBandwidth",
+      "value": "9",
+      "domain": "www.flipkart.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.flipkart.com",
+      "localStorage": [
+        {
+          "name": "lastBTCallTime",
+          "value": "\"1771755501765\""
+        },
+        {
+          "name": "isLoggedIn",
+          "value": "true"
+        },
+        {
+          "name": "NRBA_SESSION",
+          "value": "{\"value\":\"26176466bc937dcc\",\"inactiveAt\":1771757313522,\"expiresAt\":1771769901939,\"updatedAt\":1771755513801,\"sessionReplay\":0,\"sessionTraceMode\":0,\"custom\":{}}"
+        },
+        {
+          "name": "_grecaptcha",
+          "value": "09AKhCRwi3y776X61VGHTdfjoJgBNn0NtCGvXGaPtn0BX_pp1A7u2tZQCogmoPgIM5tTWVWXmU08kmXhM98xQsUXXmBSMbvkXlc5vA7dn6JuG2hMiMj1c0bR6NUj3SPU8n"
+        },
+        {
+          "name": "lastHeartbeatSentTime",
+          "value": "\"1771755501527\""
+        }
+      ]
+    },
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "rc::a",
+          "value": "YXpycWlwNWtrbGVl"
+        },
+        {
+          "name": "rc::f",
+          "value": "0aADtQnscpYtoODvxi2t-yPQDvXR7ZdQTm3FjLwD1m1-iIHyiJcqkUyHuWijUlq65oixzwvO4"
+        }
+      ]
+    }
+  ]
+}
