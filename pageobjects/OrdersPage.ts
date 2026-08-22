@@ -7,7 +7,7 @@ export class OrdersPage{
     ontheway:Locator;
     onthewayCount:Locator;
     clearAll:Locator;
-
+    //This is constructor
     constructor(page:Page){
         this.page=page;
         this.order=page.getByText('Orders');
