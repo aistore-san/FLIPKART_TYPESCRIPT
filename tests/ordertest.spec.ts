@@ -16,7 +16,7 @@ test('validate order', async ( { page, loginPage, orderPage, profilePage }) => {
     const results = await orderPage.getOnTheWayOrdersCount();
     //let count = Number(results.split(" ")[0]);
     let count = Number(results?.match(/\d+/)?.[0] ?? 0);
-      expect(count).toBe(1)
+      expect(count).toBe(2)
     
     
 })
